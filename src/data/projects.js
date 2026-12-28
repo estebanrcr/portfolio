@@ -13,7 +13,7 @@ const projects = [
     title: "The Journey Within",
     category:"Short",
     youtubeId: "48mH4c4ia58",
-    description: "A sequence of memories in motion. An oneiric compilation of the act of observing. Original Music, Sound design",
+    description: "A sequence of memories in motion. A oneiric compilation of the act of observing. Original Music, Sound design",
     thumbnail: "/images/Work_img/thejourneywithin.webp"
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     title: "NZTA",
     category:"PSA",
     youtubeId: "V6QnjLIG0VA",
-    description: "Sound design and post-production for the New Zealand Transpotation Agency Public Service Announcement",
+    description: "Sound design and post-production for the New Zealand Transportation Agency Public Service Announcement",
     thumbnail: "/images/Work_img/nzta.webp"
   },
   {
@@ -38,7 +38,7 @@ const projects = [
     category:"Commercial",
     youtubeId: "w5_XHpHjZ-4",
     description: "A quick sound mix for this commercial.",
-    thumbnail: "/images/Work_img/barnumimg.webp "
+    thumbnail: "/images/Work_img/barnumimg.webp"
   },
   {
     id: "project-6",
@@ -78,7 +78,7 @@ const projects = [
     title: "Sqairz",
     category:"Commercial", 
     youtubeId: "UtgnwUmdcEA",
-    description: "Sound Design and postproduction for this commercial",
+    description: "Sound Design and post-production for this commercial",
     thumbnail: "/images/Work_img/sqairz.png"
   },
    {
@@ -94,7 +94,7 @@ const projects = [
     title: "IF Garage",
     category:"Commercial",
     youtubeId: "E0yyunoZiVU",
-    description: "Sound Design and postproduction for this commercial",
+    description: "Sound Design and post-production for this commercial",
     thumbnail: "/images/Work_img/if_garage.png"
   },
    {
@@ -123,7 +123,7 @@ const projects = [
   },
    {
     id: "project-16",
-    title: "Comision de la Memoria",
+    title: "Comisión de la Memoria",
     category:"animation",
     youtubeId: "NTfFOHAaIgc",
     description: "Sound design for this animation",
@@ -131,7 +131,7 @@ const projects = [
   },
     {
     id: "project-17",
-    title: "F1 Carreras Informaticas",
+    title: "F1 Carreras Informáticas",
     category:"TV",
     youtubeId: "BREln3ZwITM",
     description: "Original Music, Sound design and Sound mix for this TV show",
@@ -139,7 +139,7 @@ const projects = [
   },
     {
     id: "project-18",
-    title: "LEXperts  Podcast",
+    title: "LEXperts Podcast",
     category:"podcast",
     youtubeId: "CHNf0iBKymI",
     description: "Sound Post-production for this podcast",
@@ -182,16 +182,8 @@ const projects = [
     title: "Snooping for Love",
     category:"TV",
     youtubeId: "sfbtJ3bUSuA0rHHu",
-    description: "Sound design and post-production for this Tv show",
+    description: "Sound design and post-production for this TV show",
     thumbnail: "/images/Work_img/snooping.webp"
-  },
-    {
-    id: "project-24",
-    title: "Brujas del cordobazo",
-    category:"Documentary",
-    youtubeId: "OBmkmIvwu9U",
-    description: "Sound design and post-production for this documentary",
-    thumbnail: "/images/Work_img/cordobazo.webp"
   },
 ];
 

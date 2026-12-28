@@ -1,6 +1,6 @@
 /* WORKS SECTION */
 .work {
-  color: #00000011;
+  color: #fff;
   padding: 1rem 0rem;
   text-align: center;
   font-family: "Fira Code Retina", monospace;
@@ -33,20 +33,11 @@
 
 }
 
-.projects-item:hover {
-    opacity: 1;
-  transform: translateY(-5px);
-  box-shadow: 2px 6px 20px rgba(255, 255, 255, 0.3);
-  filter: brightness(1.1);
-  /*opacity: 0.2;           /* all items dim slightly */
-  /*transition: opacity 0.4s ease;*/
-}
-
 .projects-grid .project-item:hover {
   opacity: 1;             /* hovered item stays fully visible */
-  transform: translateY(-5px); /* optional: keep your hover effect */
+  transform: translateY(-5px);
   box-shadow: 2px 6px 20px rgba(255, 255, 255, 0.3);
-   filter: brightness(1.1); /* 10% brighter */
+  filter: brightness(1.1); /* 10% brighter */
 }
 
 /* THUMBNAIL IMAGE */
@@ -102,10 +93,6 @@
   color: #f5a623;                         /* warm tone, like audio waves */
   text-shadow: 0 0 6px rgba(245, 166, 35, 0.4); /* subtle glow */
 }
-
-✅ This way each category word can have its own colour instead of all being green.
-
-
 
 /* RESPONSIVE STYLES */
 

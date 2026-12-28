@@ -4,7 +4,7 @@
   flex-wrap: wrap;
   min-height: 100vh; /* ensures section has height */
   color: #fff;
-  font-family: "Jet Brains Mono NL ExtraLight", monospace;
+  font-family: "Fira Code", monospace;
   max-width: 1100px;
   margin: 0 auto;
   padding: 1rem 0rem; /* keep your padding */
@@ -13,7 +13,6 @@
 /* About Photo */
 .about-photo {
   flex: 1 1 50%;                /* half width on desktop */
-  background-image: url("/public/images/trompeta.webp");
   background-attachment: fixed;  /* parallax effect */
   background-position: center;
   background-repeat: no-repeat;

@@ -125,7 +125,7 @@
 .services-carousel img {
   width: 80%;
   height: 120px;
-  object-fit: center;
+  object-fit: cover;
   border-radius: 4px;
 }
 

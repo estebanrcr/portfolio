@@ -124,3 +124,12 @@
   color: #12b207; /* green for success */
   text-align: center;
 }
+
+.form-status.error {
+  color: #e50914;
+}
+
+.contact-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

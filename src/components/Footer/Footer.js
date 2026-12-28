@@ -1,6 +1,6 @@
 // src/components/Footer.js
 import React from "react";
-import { FaInstagram, FaLinkedin, FaBriefcase, FaSpotify } from "react-icons/fa";
+import { FaInstagram, FaLinkedin, FaSpotify } from "react-icons/fa";
 import './Footer.css';
 
 

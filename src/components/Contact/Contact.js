@@ -9,6 +9,8 @@ function Contact() {
   });
 
   const [status, setStatus] = useState("");
+  const [statusType, setStatusType] = useState("");
+  const [isSending, setIsSending] = useState(false);
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -16,18 +18,29 @@ function Contact() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setIsSending(true);
+    setStatus("");
 
-    const response = await fetch("https://formspree.io/f/xovpaovd", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(formData),
-    });
+    try {
+      const response = await fetch("https://formspree.io/f/xovpaovd", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
 
-    if (response.ok) {
-      setStatus("Thanks! Your message has been sent.");
-      setFormData({ name: "", email: "", message: "" });
-    } else {
-      setStatus("Oops! Something went wrong. Please try again.");
+      if (response.ok) {
+        setStatus("Thanks! Your message has been sent.");
+        setStatusType("success");
+        setFormData({ name: "", email: "", message: "" });
+      } else {
+        setStatus("Oops! Something went wrong. Please try again.");
+        setStatusType("error");
+      }
+    } catch (error) {
+      setStatus("Oops! Couldn't connect. Please try again.");
+      setStatusType("error");
+    } finally {
+      setIsSending(false);
     }
   };
 
@@ -59,9 +72,11 @@ function Contact() {
           onChange={handleChange}
           required
         />
-        <button type="submit">Send </button>
+        <button type="submit" disabled={isSending}>
+          {isSending ? "Sending..." : "Send"}
+        </button>
       </form>
-      {status && <p className="form-status">{status}</p>}
+      {status && <p className={`form-status ${statusType}`}>{status}</p>}
     </section>
   );
 }

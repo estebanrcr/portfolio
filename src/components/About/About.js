@@ -4,7 +4,10 @@ import "./About.css";
 function About() {
   return (
     <section id="about" className="about section">
-      <div className="about-photo"></div>
+      <div
+        className="about-photo"
+        style={{ backgroundImage: `url("${process.env.PUBLIC_URL}/images/trompeta.webp")` }}
+      ></div>
 
       <div className="about-text section">
         <h2>About Me</h2>

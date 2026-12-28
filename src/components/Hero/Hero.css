@@ -1,5 +1,5 @@
 .hero {
-  font-family: "Fira Code Retina", monospace;
+  font-family: "Fira Code", monospace;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -83,15 +83,11 @@
   z-index: 5;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+  cursor: pointer;
   margin-top: 8rem;
   padding: .8rem 2rem;
   font-size: 1.2rem;
   border-radius: 5px;
-}
-
-.cta-button:hover {
-  background-color: #12b207 !important;
-  border-color: #12b207 !important;
 }
 
 /* =====================
@@ -198,5 +194,12 @@
   -moz-text-fill-color: #ffffff !important;    /* Firefox (if supported) */
   -webkit-font-smoothing: antialiased;          /* smooth text rendering */
   -moz-osx-font-smoothing: grayscale;          /* smooth on Mac/Firefox */
+}
+
+.cta-button:hover,
+.cta-button:focus-visible {
+  background-color: #12b207 !important;
+  border-color: #12b207 !important;
+  color: #ffffff !important;
 }
 

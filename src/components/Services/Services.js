@@ -30,7 +30,7 @@ export default function Services() {
         <Swiper
           modules={[Autoplay]}
           spaceBetween={5}
-          slidesPerView={4}       // 👈 Show 3 slides at once
+          slidesPerView={4}
           loop={true}
           speed={1200} // transition takes 1.2 seconds
           autoplay={{
@@ -71,8 +71,10 @@ export default function Services() {
 
         <div className="clients-column">
           <h3>CLIENTS</h3>
-          Netflix, Encuentro channel, PakaPaka channel, Talleres, GSMA, Dole, Instant Finance, Malevo Films,Paye Cine, Cordoba Government, DeporTv Channel
-          Local Studios, Independent Artists, Hü Productora, Doble Clic, Universidad Blas Pascal, Tronera Producciones, LaMetro. Claro America, San Luis Cine, Canal 10 S.R.T 
+          Netflix, Encuentro channel, PakaPaka channel, Talleres, GSMA, Dole, Instant Finance,
+          Malevo Films, Paye Cine, Cordoba Government, DeporTv Channel, Local Studios,
+          Independent Artists, Hü Productora, Doble Clic, Universidad Blas Pascal,
+          Tronera Producciones, LaMetro, Claro America, San Luis Cine, Canal 10 S.R.T
         </div>
       </div>
 

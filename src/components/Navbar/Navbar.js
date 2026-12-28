@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Link as ScrollLink, scroller } from "react-scroll";
+import { scroller } from "react-scroll";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import "./Navbar.css";
 

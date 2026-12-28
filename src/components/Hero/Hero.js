@@ -28,7 +28,13 @@ function Hero() {
       <h1>Esteban Rozzi</h1>
       <h2>Sound Design . Original Music</h2>
       <p>Bringing visuals to life through sound.</p>
-      <a href="#work" className="cta-button">Play Showreel</a>
+      <button
+        type="button"
+        className="cta-button"
+        onClick={() => document.getElementById("work")?.scrollIntoView({ behavior: "smooth" })}
+      >
+        Play Showreel
+      </button>
     </section>
   );
 }
