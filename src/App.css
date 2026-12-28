@@ -3,7 +3,8 @@
   --section-padding-bottom: 6rem;
   --section-gap: 2rem;
   --max-content-width: 1000px;
-  --font-family: "Fira Code", monospace;
+  --font-family: "IBM Plex Sans", sans-serif;
+  --font-mono: "Fira Code", monospace;
   --bg-color: #0e0e0e;
   --text-color: #fff;
   --text-muted: #ccc;
@@ -14,6 +15,16 @@ body {
   font-family: var(--font-family);
   background-color: var(--bg-color);
   color: var(--text-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+button {
+  font-family: var(--font-mono);
 }
 
 .section {

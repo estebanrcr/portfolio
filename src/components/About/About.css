@@ -4,7 +4,7 @@
   flex-wrap: wrap;
   min-height: 100vh; /* ensures section has height */
   color: #fff;
-  font-family: "Fira Code", monospace;
+  font-family: "IBM Plex Sans", sans-serif;
   max-width: 1100px;
   margin: 0 auto;
   padding: 1rem 0rem; /* keep your padding */
@@ -36,6 +36,7 @@
   font-weight: 300;
   margin-bottom: 1.5rem;
   color: #fff;
+  font-family: "Fira Code", monospace;
 }
 
 .about-text p {
