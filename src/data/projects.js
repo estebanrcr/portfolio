@@ -20,7 +20,7 @@ const projects = [
     id: "project-3",
     title: "GSMA",
     category:"Campaign",
-    youtubeId: "48mH4c4ia58",
+    youtubeId: "LyRxCeYwWT0",
     description: "Sound design for this GSMA Campaign",
     thumbnail: "/images/Work_img/gsmaimg.webp"
   },
