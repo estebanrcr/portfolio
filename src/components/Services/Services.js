@@ -20,6 +20,30 @@ export default function Services() {
     "/images/Things/piano2.webp",
   ];
 
+  const clients = [
+    "Netflix",
+    "Encuentro channel",
+    "PakaPaka channel",
+    "Talleres",
+    "GSMA",
+    "Dole",
+    "Instant Finance",
+    "Malevo Films",
+    "Paye Cine",
+    "Cordoba Government",
+    "DeporTv Channel",
+    "Local Studios",
+    "Independent Artists",
+    "Hü Productora",
+    "Doble Clic",
+    "Universidad Blas Pascal",
+    "Tronera Producciones",
+    "LaMetro",
+    "Claro America",
+    "San Luis Cine",
+    "Canal 10 S.R.T",
+  ];
+
 
 
   return (
@@ -71,10 +95,13 @@ export default function Services() {
 
         <div className="clients-column">
           <h3>CLIENTS</h3>
-          Netflix, Encuentro channel, PakaPaka channel, Talleres, GSMA, Dole, Instant Finance,
-          Malevo Films, Paye Cine, Cordoba Government, DeporTv Channel, Local Studios,
-          Independent Artists, Hü Productora, Doble Clic, Universidad Blas Pascal,
-          Tronera Producciones, LaMetro, Claro America, San Luis Cine, Canal 10 S.R.T
+          <ul className="clients-list">
+            {clients.map((client) => (
+              <li key={client} className="client-chip">
+                {client}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
 

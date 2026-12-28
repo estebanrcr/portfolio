@@ -33,7 +33,7 @@ function Hero() {
         className="cta-button"
         onClick={() => document.getElementById("work")?.scrollIntoView({ behavior: "smooth" })}
       >
-        Play Showreel
+        Selected Works
       </button>
     </section>
   );
