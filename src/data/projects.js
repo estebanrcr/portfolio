@@ -30,7 +30,7 @@ const projects = [
     id: "project-4",
     featured: true,
     title: "NZTA",
-    category:"PSA",
+    category:"Public Announcement",
     youtubeId: "V6QnjLIG0VA",
     description: "Sound design and post-production for the New Zealand Transportation Agency Public Service Announcement",
     thumbnail: "/images/Work_img/nzta.webp"
