@@ -210,6 +210,14 @@ const projects = [
     description: "GSMA public announcement — Building Prosperity",
     thumbnail: "/images/Work_img/gsma_building_prosperity.jpg"
   },
+  {
+    id: "project-26",
+    title: "Super Mipi - 10 Años",
+    category: "Public Announcement",
+    youtubeId: "I586i4PZKR8",
+    description: "Super Mipi — 10 Años",
+    thumbnail: "/images/Work_img/super_mipi_10_anos.jpg"
+  },
 ];
 
 export default projects;
