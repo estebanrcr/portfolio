@@ -290,6 +290,14 @@ const projects = [
     description: "TikTok Brand Safety Speaking",
     thumbnail: "/images/Work_img/tiktok_brand_safety.jpg"
   },
+  {
+    id: "project-36",
+    title: "Martin Fierro Ep1",
+    category: "AI",
+    youtubeId: "MMzNCJJKB4M",
+    description: "Martin Fierro — Ep1",
+    thumbnail: "/images/Work_img/martin_fierro_ep1.jpg"
+  },
 ];
 
 export default projects;
