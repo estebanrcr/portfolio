@@ -314,6 +314,14 @@ const projects = [
     description: "Jubilada Peligrosa — Ep37",
     thumbnail: "/images/Work_img/jubilada_peligrosa_ep37.jpg"
   },
+  {
+    id: "project-39",
+    title: "El extra - Ep19",
+    category: "series",
+    youtubeId: "66KdnF1SolE",
+    description: "El extra — Ep19",
+    thumbnail: "/images/Work_img/el_extra_ep19.jpg"
+  },
 ];
 
 export default projects;
