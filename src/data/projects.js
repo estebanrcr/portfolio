@@ -2,6 +2,7 @@
 const projects = [
   {
     id: "project-1",
+    featured: true,
     title: "IF Apply" ,
     category:"Commercial",
     youtubeId: "QoLOomL1sVs",
@@ -10,6 +11,7 @@ const projects = [
   },
   {
     id: "project-2",
+    featured: true,
     title: "The Journey Within",
     category:"Short",
     youtubeId: "48mH4c4ia58",
@@ -26,6 +28,7 @@ const projects = [
   },
   {
     id: "project-4",
+    featured: true,
     title: "NZTA",
     category:"PSA",
     youtubeId: "V6QnjLIG0VA",
@@ -59,6 +62,7 @@ const projects = [
 
    {
     id: "project-8",
+    featured: true,
     title: "Cafe Wow Dole",
     category:"Ad",
     youtubeId: "TUysaC4_PZQ",
@@ -83,6 +87,7 @@ const projects = [
   },
    {
     id: "project-11",
+    featured: true,
     title: "SuperCelda",
     category:"Exp Short",
     youtubeId: "FnSaLydtCOs",
@@ -107,6 +112,7 @@ const projects = [
   },
    {
     id: "project-14",
+    featured: true,
     title: "Mindset",
     category:"Documentary",
     youtubeId: "cbR-fuWs-2g",
@@ -115,6 +121,7 @@ const projects = [
   },
    {
     id: "project-15",
+    featured: true,
     title: "Talleres La nueva Camiseta",
     category:"Ad",
     youtubeId: "W-mdfL536v8",
@@ -147,6 +154,7 @@ const projects = [
   },
     {
     id: "project-19",
+    featured: true,
     title: "Lago Escondido",
     category: "Documentary",
     youtubeId: "yvPNeIMgk9M",
@@ -171,6 +179,7 @@ const projects = [
   },
     {
     id: "project-22",
+    featured: true,
     title: "Capucha",
     category:"AudioBook",
     youtubeId: "tn0G3xphn4k",

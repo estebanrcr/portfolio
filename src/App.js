@@ -9,6 +9,7 @@ import Services from './components/Services/Services';
 import Footer from './components/Footer/Footer.js';
 import ProjectPage from './ProjectPage';
 import Labs from './components/Labs/Labs'; // import your Labs page
+import Works from './components/Works/Works';
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
           </>
         } />
         <Route path="/work/:id" element={<ProjectPage />} />
+        <Route path="/works" element={<Works />} />
         <Route path="/labs" element={<Labs />} /> {/* new Labs route */}
       </Routes>
     </Router>

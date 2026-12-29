@@ -1,0 +1,62 @@
+import React, { useEffect, useMemo, useState } from "react";
+import projects from "../../data/projects";
+import ProjectCard from "../Work/ProjectCard";
+import Footer from "../Footer/Footer";
+import "../Work/Work.css";
+import "./Works.css";
+
+export default function Works() {
+  const [activeCategory, setActiveCategory] = useState("All");
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, []);
+
+  const categories = useMemo(() => {
+    const unique = Array.from(new Set(projects.map((project) => project.category)));
+    return ["All", ...unique];
+  }, []);
+
+  const filteredProjects =
+    activeCategory === "All"
+      ? projects
+      : projects.filter((project) => project.category === activeCategory);
+
+  return (
+    <>
+      <section className="works-page section">
+        <div className="works-header">
+          <p className="works-eyebrow">Archive</p>
+          <h1>All Works</h1>
+          <p className="works-intro">
+            A broader selection of sound design, music and audio post-production projects.
+          </p>
+        </div>
+
+        <div className="works-filters" aria-label="Project filters">
+          {categories.map((category) => (
+            <button
+              key={category}
+              type="button"
+              className={`works-filter ${activeCategory === category ? "active" : ""}`}
+              onClick={() => setActiveCategory(category)}
+            >
+              {category}
+            </button>
+          ))}
+        </div>
+
+        <p className="works-count">
+          {filteredProjects.length} {filteredProjects.length === 1 ? "project" : "projects"}
+        </p>
+
+        <div className="projects-grid">
+          {filteredProjects.map((project) => (
+            <ProjectCard key={project.id} project={project} />
+          ))}
+        </div>
+      </section>
+      <Footer />
+    </>
+  );
+}
