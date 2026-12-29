@@ -44,6 +44,7 @@ export default function Services() {
     "Canal 10 S.R.T",
     "Big Motoring World",
     "Shorta",
+    "Arcor",
   ];
 
 
