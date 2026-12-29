@@ -306,6 +306,14 @@ const projects = [
     description: "Desalados — Ep2",
     thumbnail: "/images/Work_img/desalados_ep2.jpg"
   },
+  {
+    id: "project-38",
+    title: "Jubilada Peligrosa - Ep37",
+    category: "series",
+    youtubeId: "m4GPfF6aRuA",
+    description: "Jubilada Peligrosa — Ep37",
+    thumbnail: "/images/Work_img/jubilada_peligrosa_ep37.jpg"
+  },
 ];
 
 export default projects;

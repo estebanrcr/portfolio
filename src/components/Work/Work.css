@@ -127,6 +127,12 @@
   text-transform: uppercase;
   text-shadow: 0 0 8px rgba(124, 247, 255, 0.35);
 }
+.project-category.series {
+  color: #b388ff;
+  font-style: italic;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px rgba(179, 136, 255, 0.35);
+}
 
 /* RESPONSIVE STYLES */
 
