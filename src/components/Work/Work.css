@@ -24,6 +24,11 @@
   align-items: start;
 }
 
+.work .projects-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
 /* SINGLE PROJECT ITEM */
 .project-item {
   text-decoration: none;
@@ -132,6 +137,10 @@
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     gap: 0.5rem;
   }
+
+  .work .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   
   .project-item h3 {
     font-size: 1.1rem;
@@ -144,7 +153,8 @@
 
 /* Mobile (small screens) */
 @media (max-width: 600px) {
- .projects-grid {
+  .projects-grid,
+  .work .projects-grid {
     display: flex;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
