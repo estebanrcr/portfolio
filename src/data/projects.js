@@ -89,7 +89,7 @@ const projects = [
     id: "project-11",
     featured: true,
     title: "SuperCelda",
-    category:"Exp Short",
+    category:"Short",
     youtubeId: "FnSaLydtCOs",
     description: "Original Music and Sound design for this short film",
     thumbnail: "/images/Work_img/superceldaimg.webp"
