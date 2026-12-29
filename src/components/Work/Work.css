@@ -65,7 +65,7 @@
 .project-item h3 {
   margin-top: .3rem;
   margin-bottom: 0.4rem;
-  font-size: 0.8rem;
+  font-size: 0.96rem;
   font-weight: 400;
   color: #ccc;
 }
@@ -97,7 +97,7 @@
 .project-category {
   color: #ffffff;   /* choose a bright colour */
   font-weight: 600;
-  font-size: 0.85em;  /* slightly smaller than title */
+  font-size: 1.02em;  /* slightly smaller than title */
   margin-left: 0.4rem;
 }
 .project-category.commercial { font-weight: bold; }        /* bold */
