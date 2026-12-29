@@ -34,10 +34,17 @@
 
 .works-filters {
   display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 2rem 0 1rem;
+}
+
+.works-filters-row {
+  display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.7rem;
-  margin: 2rem 0 1rem;
 }
 
 .works-filter {
@@ -80,6 +87,16 @@
 @media (max-width: 600px) {
   .works-page {
     padding-top: 5.5rem;
+  }
+
+  .works-filters {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .works-filters-row {
+    display: contents;
   }
 
   .works-header h1 {

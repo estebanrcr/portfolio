@@ -18,6 +18,10 @@ export default function Works() {
     return ["All", ...unique];
   }, []);
 
+  // Split the tag chips into two balanced rows
+  const rowSize = Math.ceil(categories.length / 2);
+  const filterRows = [categories.slice(0, rowSize), categories.slice(rowSize)];
+
   const filteredProjects =
     activeCategory === "All"
       ? projects
@@ -35,15 +39,19 @@ export default function Works() {
         </div>
 
         <div className="works-filters" aria-label="Project filters">
-          {categories.map((category) => (
-            <button
-              key={category}
-              type="button"
-              className={`works-filter ${activeCategory === category ? "active" : ""}`}
-              onClick={() => setActiveCategory(category)}
-            >
-              {category}
-            </button>
+          {filterRows.map((row, rowIndex) => (
+            <div className="works-filters-row" key={rowIndex}>
+              {row.map((category) => (
+                <button
+                  key={category}
+                  type="button"
+                  className={`works-filter ${activeCategory === category ? "active" : ""}`}
+                  onClick={() => setActiveCategory(category)}
+                >
+                  {category}
+                </button>
+              ))}
+            </div>
           ))}
         </div>
 
