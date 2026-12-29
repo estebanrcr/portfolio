@@ -226,6 +226,14 @@ const projects = [
     description: "Ella — Moving day",
     thumbnail: "/images/Work_img/ella_moving_day.jpg"
   },
+  {
+    id: "project-28",
+    title: "Festival de Dean Funes - Camino a los 70's",
+    category: "Public Announcement",
+    youtubeId: "bf0TOh3RizE",
+    description: "Festival de Dean Funes — Camino a los 70's",
+    thumbnail: "/images/Work_img/festival_dean_funes.jpg"
+  },
 ];
 
 export default projects;
