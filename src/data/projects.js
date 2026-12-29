@@ -266,6 +266,14 @@ const projects = [
     description: "Nobs — Extract",
     thumbnail: "/images/Work_img/nobs_extract.jpg"
   },
+  {
+    id: "project-33",
+    title: "Susuki - 10 Year Warranty",
+    category: "Commercial",
+    youtubeId: "2gtJvRIMc00",
+    description: "Susuki — 10 Year Warranty",
+    thumbnail: "/images/Work_img/susuki_10_year_warranty.jpg"
+  },
 ];
 
 export default projects;
