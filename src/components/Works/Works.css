@@ -72,6 +72,11 @@
   color: #9a9a9a;
 }
 
+/* Smaller category tags on All Works, keeping PODCAST at its original size */
+.works-page .project-category:not(.podcast) {
+  font-size: 0.72em;
+}
+
 @media (max-width: 600px) {
   .works-page {
     padding-top: 5.5rem;
