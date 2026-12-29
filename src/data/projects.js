@@ -218,6 +218,14 @@ const projects = [
     description: "Super Mipi — 10 Años",
     thumbnail: "/images/Work_img/super_mipi_10_anos.jpg"
   },
+  {
+    id: "project-27",
+    title: "Ella - Moving day",
+    category: "Commercial",
+    youtubeId: "-4AVt_v_4LI",
+    description: "Ella — Moving day",
+    thumbnail: "/images/Work_img/ella_moving_day.jpg"
+  },
 ];
 
 export default projects;
