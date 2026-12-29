@@ -242,6 +242,14 @@ const projects = [
     description: "Orson Interview extract",
     thumbnail: "/images/Work_img/orson_interview.jpg"
   },
+  {
+    id: "project-30",
+    title: "La Pampa - Gobierno",
+    category: "Public Announcement",
+    youtubeId: "VAmYgAOGV6E",
+    description: "La Pampa — Gobierno",
+    thumbnail: "/images/Work_img/la_pampa_gobierno.jpg"
+  },
 ];
 
 export default projects;
