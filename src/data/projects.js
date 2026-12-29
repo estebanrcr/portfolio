@@ -346,6 +346,14 @@ const projects = [
     description: "Meantime — Event",
     thumbnail: "/images/Work_img/meantime_event.jpg"
   },
+  {
+    id: "project-43",
+    title: "Comision y Archivo Memoria - Raul",
+    category: "animation",
+    youtubeId: "IpZDVg2iUZs",
+    description: "Comisión y Archivo Memoria — Raúl",
+    thumbnail: "/images/Work_img/comision_archivo_memoria_raul.jpg"
+  },
 ];
 
 export default projects;
