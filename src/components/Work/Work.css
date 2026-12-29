@@ -135,6 +135,10 @@
 }
 
 /* SELECTED WORKS HOVER CAPTION BAR */
+.work .project-item {
+  cursor: pointer;
+}
+
 .work .project-thumb {
   position: relative;
 }
