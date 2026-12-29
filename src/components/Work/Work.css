@@ -116,6 +116,13 @@
   color: #f5a623;                         /* warm tone, like audio waves */
   text-shadow: 0 0 6px rgba(245, 166, 35, 0.4); /* subtle glow */
 }
+.project-category.ai {
+  color: #7cf7ff;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-shadow: 0 0 8px rgba(124, 247, 255, 0.35);
+}
 
 /* RESPONSIVE STYLES */
 
