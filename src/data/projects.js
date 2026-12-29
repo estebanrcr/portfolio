@@ -258,6 +258,14 @@ const projects = [
     description: "Microplastics — extract",
     thumbnail: "/images/Work_img/microplastics_extract.jpg"
   },
+  {
+    id: "project-32",
+    title: "Nobs - Extract",
+    category: "Commercial",
+    youtubeId: "OukNYrsiQio",
+    description: "Nobs — Extract",
+    thumbnail: "/images/Work_img/nobs_extract.jpg"
+  },
 ];
 
 export default projects;
