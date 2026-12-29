@@ -370,6 +370,46 @@ const projects = [
     description: "Comisión y Archivo Memoria — Poéticas",
     thumbnail: "/images/Work_img/comision_archivo_memoria_poeticas.jpg"
   },
+  {
+    id: "project-46",
+    title: "IF - Moving out",
+    category: "animation",
+    youtubeId: "uTeMDl85YGw",
+    description: "IF — Moving out",
+    thumbnail: "/images/Work_img/if_moving_out.jpg"
+  },
+  {
+    id: "project-47",
+    title: "IF - Mot",
+    category: "animation",
+    youtubeId: "OE0-WnpIAWI",
+    description: "IF — Mot",
+    thumbnail: "/images/Work_img/if_mot.jpg"
+  },
+  {
+    id: "project-48",
+    title: "IF - Just Married",
+    category: "animation",
+    youtubeId: "jQ8vacSRAT8",
+    description: "IF — Just Married",
+    thumbnail: "/images/Work_img/if_just_married.jpg"
+  },
+  {
+    id: "project-49",
+    title: "IF - House in Reno",
+    category: "animation",
+    youtubeId: "DeuNP0yBNLY",
+    description: "IF — House in Reno",
+    thumbnail: "/images/Work_img/if_house_in_reno.jpg"
+  },
+  {
+    id: "project-50",
+    title: "IF - Holiday",
+    category: "animation",
+    youtubeId: "GfeRNgo7ZVY",
+    description: "IF — Holiday",
+    thumbnail: "/images/Work_img/if_holiday.jpg"
+  },
 ];
 
 export default projects;
