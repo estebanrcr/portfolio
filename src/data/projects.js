@@ -194,6 +194,14 @@ const projects = [
     description: "Sound design and post-production for this TV show",
     thumbnail: "/images/Work_img/snooping.webp"
   },
+  {
+    id: "project-24",
+    title: "GSMA - Anatomy of a Scam - French",
+    category: "Public Announcement",
+    youtubeId: "9mWOx_CQbXg",
+    description: "GSMA public announcement — Anatomy of a Scam (French version)",
+    thumbnail: "/images/Work_img/gsma_anatomy.jpg"
+  },
 ];
 
 export default projects;
