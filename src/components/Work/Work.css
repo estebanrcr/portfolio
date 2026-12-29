@@ -103,7 +103,6 @@
 .project-category.commercial { font-weight: bold; }        /* bold */
 .project-category.short { font-style: italic; }           /* italic */
 .project-category.psa { text-transform: uppercase; }      /* uppercase */
-.project-category.ad { letter-spacing: 2px; font-weight: 500; } /* spaced letters, medium weight */
 .project-category.campaign { font-style: italic; font-weight: 300; } /* light italic */
 .project-category.documentary { text-decoration: underline; } /* optional extra */
 .project-category.animation { letter-spacing: 1.5px; font-style: italic; }

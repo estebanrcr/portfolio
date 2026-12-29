@@ -64,7 +64,7 @@ const projects = [
     id: "project-8",
     featured: true,
     title: "Cafe Wow Dole",
-    category:"Ad",
+    category:"Commercial",
     youtubeId: "TUysaC4_PZQ",
     description: "Sound design and mix for Ad",
     thumbnail: "/images/Work_img/dole.png"
@@ -105,7 +105,7 @@ const projects = [
    {
     id: "project-13",
     title: "Sayri",
-    category:"Ad",
+    category:"Commercial",
     youtubeId: "_MoOhjGZLf4",
     description: "Original Music and Sound design for this Ad",
     thumbnail: "/images/Work_img/sayri.webp"
@@ -123,7 +123,7 @@ const projects = [
     id: "project-15",
     featured: true,
     title: "Talleres La nueva Camiseta",
-    category:"Ad",
+    category:"Commercial",
     youtubeId: "W-mdfL536v8",
     description: "Original Music and Sound design for this ad",
     thumbnail: "/images/Work_img/talleres.webp"
