@@ -322,6 +322,14 @@ const projects = [
     description: "El extra — Ep19",
     thumbnail: "/images/Work_img/el_extra_ep19.jpg"
   },
+  {
+    id: "project-40",
+    title: "AA - Influencer Interns - Gok Wan",
+    category: "Commercial",
+    youtubeId: "xsYYPyYJSeQ",
+    description: "AA — Influencer Interns - Gok Wan",
+    thumbnail: "/images/Work_img/aa_influencer_interns_gok_wan.jpg"
+  },
 ];
 
 export default projects;
