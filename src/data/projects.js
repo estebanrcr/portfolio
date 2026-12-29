@@ -298,6 +298,14 @@ const projects = [
     description: "Martin Fierro — Ep1",
     thumbnail: "/images/Work_img/martin_fierro_ep1.jpg"
   },
+  {
+    id: "project-37",
+    title: "Desalados Ep2",
+    category: "AI",
+    youtubeId: "YTYvZ1x9tII",
+    description: "Desalados — Ep2",
+    thumbnail: "/images/Work_img/desalados_ep2.jpg"
+  },
 ];
 
 export default projects;
