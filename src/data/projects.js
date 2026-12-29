@@ -274,6 +274,14 @@ const projects = [
     description: "Susuki — 10 Year Warranty",
     thumbnail: "/images/Work_img/susuki_10_year_warranty.jpg"
   },
+  {
+    id: "project-34",
+    title: "The Goat - Organix",
+    category: "Commercial",
+    youtubeId: "yU3-lem-XeU",
+    description: "The Goat — Organix",
+    thumbnail: "/images/Work_img/the_goat_organix.jpg"
+  },
 ];
 
 export default projects;
