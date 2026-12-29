@@ -338,6 +338,14 @@ const projects = [
     description: "AA — Influencer Interns - Ellie Taylor",
     thumbnail: "/images/Work_img/aa_influencer_interns_ellie_taylor.jpg"
   },
+  {
+    id: "project-42",
+    title: "Meantime - Event",
+    category: "Commercial",
+    youtubeId: "Sk_PDv8gM9E",
+    description: "Meantime — Event",
+    thumbnail: "/images/Work_img/meantime_event.jpg"
+  },
 ];
 
 export default projects;
