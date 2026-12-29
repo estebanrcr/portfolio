@@ -14,6 +14,7 @@ export default function Works() {
 
   const categories = useMemo(() => {
     const unique = Array.from(new Set(projects.map((project) => project.category)));
+    if (!unique.includes("AI")) unique.push("AI");
     return ["All", ...unique];
   }, []);
 
