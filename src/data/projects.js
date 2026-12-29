@@ -21,7 +21,7 @@ const projects = [
   {
     id: "project-3",
     title: "GSMA",
-    category:"Campaign",
+    category:"Public Announcement",
     youtubeId: "LyRxCeYwWT0",
     description: "Sound design for this GSMA Campaign",
     thumbnail: "/images/Work_img/gsmaimg.webp"
@@ -72,7 +72,7 @@ const projects = [
    {
     id: "project-9",
     title: "Bodega del Gredal",
-    category:"Campaign",
+    category:"Commercial",
     youtubeId: "GoUBFQdEUaI",
     description: "Sound mix and post-production for this Campaign video, showcasing the process of creating a wine in Bodega del Gredal",
     thumbnail: "/images/Work_img/vendimiaimg.webp"
