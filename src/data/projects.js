@@ -250,6 +250,14 @@ const projects = [
     description: "La Pampa — Gobierno",
     thumbnail: "/images/Work_img/la_pampa_gobierno.jpg"
   },
+  {
+    id: "project-31",
+    title: "Microplastics - extract",
+    category: "Documentary",
+    youtubeId: "_rg7AvKnuVQ",
+    description: "Microplastics — extract",
+    thumbnail: "/images/Work_img/microplastics_extract.jpg"
+  },
 ];
 
 export default projects;
