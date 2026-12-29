@@ -354,6 +354,14 @@ const projects = [
     description: "Comisión y Archivo Memoria — Raúl",
     thumbnail: "/images/Work_img/comision_archivo_memoria_raul.jpg"
   },
+  {
+    id: "project-44",
+    title: "Comision y Archivo Memoria - Cordobazo",
+    category: "animation",
+    youtubeId: "5lzQz93em6E",
+    description: "Comisión y Archivo Memoria — Cordobazo",
+    thumbnail: "/images/Work_img/comision_archivo_memoria_cordobazo.jpg"
+  },
 ];
 
 export default projects;
