@@ -202,6 +202,14 @@ const projects = [
     description: "GSMA public announcement — Anatomy of a Scam (French version)",
     thumbnail: "/images/Work_img/gsma_anatomy.jpg"
   },
+  {
+    id: "project-25",
+    title: "GSMA - Building Prosperity",
+    category: "Public Announcement",
+    youtubeId: "uWl7KfnsV2M",
+    description: "GSMA public announcement — Building Prosperity",
+    thumbnail: "/images/Work_img/gsma_building_prosperity.jpg"
+  },
 ];
 
 export default projects;
