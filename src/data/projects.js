@@ -234,6 +234,14 @@ const projects = [
     description: "Festival de Dean Funes — Camino a los 70's",
     thumbnail: "/images/Work_img/festival_dean_funes.jpg"
   },
+  {
+    id: "project-29",
+    title: "Orson Interview extract",
+    category: "podcast",
+    youtubeId: "vc28h9-edUA",
+    description: "Orson Interview extract",
+    thumbnail: "/images/Work_img/orson_interview.jpg"
+  },
 ];
 
 export default projects;
