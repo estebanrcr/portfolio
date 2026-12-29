@@ -146,7 +146,7 @@
   bottom: 0;
   width: 100%;
   padding: 0.7rem 0.85rem;
-  background: rgba(85, 85, 85, 0.85);
+  background: rgba(0, 0, 0, 0.7);
   text-align: center;
   transform: translateY(100%);
   transition: transform 0.45s ease;
