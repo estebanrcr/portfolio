@@ -282,6 +282,14 @@ const projects = [
     description: "The Goat — Organix",
     thumbnail: "/images/Work_img/the_goat_organix.jpg"
   },
+  {
+    id: "project-35",
+    title: "TikTok Brand Safety Speaking",
+    category: "Commercial",
+    youtubeId: "YkV5e_0R8k4",
+    description: "TikTok Brand Safety Speaking",
+    thumbnail: "/images/Work_img/tiktok_brand_safety.jpg"
+  },
 ];
 
 export default projects;
