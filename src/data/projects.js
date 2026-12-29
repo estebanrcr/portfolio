@@ -330,6 +330,14 @@ const projects = [
     description: "AA — Influencer Interns - Gok Wan",
     thumbnail: "/images/Work_img/aa_influencer_interns_gok_wan.jpg"
   },
+  {
+    id: "project-41",
+    title: "AA - Influencer Interns - Ellie Taylor",
+    category: "Commercial",
+    youtubeId: "kXd_CuABe84",
+    description: "AA — Influencer Interns - Ellie Taylor",
+    thumbnail: "/images/Work_img/aa_influencer_interns_ellie_taylor.jpg"
+  },
 ];
 
 export default projects;
