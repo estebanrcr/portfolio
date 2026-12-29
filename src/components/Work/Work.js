@@ -13,7 +13,7 @@ export default function Work() {
       <h2>SELECTED WORKS</h2>
       <div className="projects-grid">
         {featuredProjects.map((project) => (
-          <ProjectCard key={project.id} project={project} />
+          <ProjectCard key={project.id} project={project} overlay />
         ))}
       </div>
       <div className="work-actions">
