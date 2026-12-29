@@ -42,6 +42,8 @@ export default function Services() {
     "Claro America",
     "San Luis Cine",
     "Canal 10 S.R.T",
+    "Big Motoring World",
+    "Shorta",
   ];
 
 
