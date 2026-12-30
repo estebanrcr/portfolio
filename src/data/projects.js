@@ -426,6 +426,14 @@ const projects = [
     description: "La historia se hace camiseta",
     thumbnail: "/images/Work_img/la_historia_se_hace_camiseta.jpg"
   },
+  {
+    id: "project-53",
+    title: "Vis a Vis - Lois",
+    category: "Commercial",
+    youtubeId: "Ydq2jMptjc8",
+    description: "Vis a Vis - Lois",
+    thumbnail: "/images/Work_img/vis_a_vis_lois.jpg"
+  },
 ];
 
 export default projects;
