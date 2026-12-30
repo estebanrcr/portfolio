@@ -418,6 +418,14 @@ const projects = [
     description: "LEX - Benchmarking Cost",
     thumbnail: "/images/Work_img/lex_benchmarking_cost.jpg"
   },
+  {
+    id: "project-52",
+    title: "La historia se hace camiseta",
+    category: "Commercial",
+    youtubeId: "DdGYab9kOlQ",
+    description: "La historia se hace camiseta",
+    thumbnail: "/images/Work_img/la_historia_se_hace_camiseta.jpg"
+  },
 ];
 
 export default projects;
