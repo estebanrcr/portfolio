@@ -87,6 +87,17 @@
   font-size: 0.72em;
 }
 
+/* On desktop, keep the title close in size to the category tag */
+@media (min-width: 901px) {
+  .works-page .project-item h3 {
+    font-size: 0.78rem;
+  }
+
+  .works-page .project-category:not(.podcast) {
+    font-size: 0.9em;
+  }
+}
+
 @media (max-width: 900px) {
   .works-page {
     padding-left: 1.5rem;
