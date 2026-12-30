@@ -41,6 +41,15 @@
   margin-bottom: 2rem;
 }
 
+/* Keep hero text above the background video and gradient */
+.hero h1,
+.hero h2,
+.hero p {
+  position: relative;
+  z-index: 2;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+}
+
 /* === Video Background === */
 .hero-video {
   position: absolute;
