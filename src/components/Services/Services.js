@@ -91,7 +91,7 @@ export default function Services() {
             <li>Sound Design</li>
             <li>Mixing & Mastering</li>
             <li>Music Composition</li>
-            <li>Dialogue Editing</li>
+            <li>Re-recording Mixing</li>
             <li>Audio Post-Production</li>
           </ul>
         </div>
