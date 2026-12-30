@@ -442,6 +442,14 @@ const projects = [
     description: "La Apuesta",
     thumbnail: "/images/Work_img/la_apuesta.jpg"
   },
+  {
+    id: "project-55",
+    title: "Tokio",
+    category: "film",
+    youtubeId: "XhH7c4rDTF0",
+    description: "Tokio",
+    thumbnail: "/images/Work_img/tokio.jpg"
+  },
 ];
 
 export default projects;
