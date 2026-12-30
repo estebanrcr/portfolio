@@ -30,11 +30,30 @@
   cursor: pointer;
 }
 
+.navbar-links li > span,
+.navbar-links li a {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
 .navbar-links li a {
   color: #17fd36;
   text-decoration: none;
   font-size: 1.1rem;
   transition: color 0.3s ease;
+}
+
+/* Active section underline */
+.navbar-links li.active > span::after,
+.navbar-links li.active > a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: #17fd36;
 }
 
 .navbar-links li a:hover {
