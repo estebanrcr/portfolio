@@ -3,7 +3,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./Work.css";
 
-export default function ProjectCard({ project, overlay = false, onSelect }) {
+export default function ProjectCard({ project, overlay = false, onSelect }, { currentMessages }) {
   const title = (
     <h3>
       {project.title}{" "}
@@ -39,7 +39,7 @@ export default function ProjectCard({ project, overlay = false, onSelect }) {
             onSelect();
           }
         }}
-        aria-label={`Play ${project.title}`}
+        aria-label={currentMessages.projectCard.playLabel.replace("{title}", project.title)}
       >
         {content}
       </div>

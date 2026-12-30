@@ -2,11 +2,11 @@ import React, { useEffect, useMemo, useState } from "react";
 import projects from "../../data/projects";
 import ProjectCard from "../Work/ProjectCard";
 import WorkLightbox from "../Work/WorkLightbox";
-import Footer from "../Footer/Footer";
+import Footer from "../Footer/footer";
 import "../Work/Work.css";
 import "./Works.css";
 
-export default function Works() {
+export default function Works({ language, currentMessages }) {
   const [activeCategory, setActiveCategory] = useState("All");
   const [activeIndex, setActiveIndex] = useState(null);
 
@@ -33,11 +33,9 @@ export default function Works() {
     <>
       <section className="works-page section">
         <div className="works-header">
-          <p className="works-eyebrow">Archive</p>
-          <h1>All Works</h1>
-          <p className="works-intro">
-            A broader selection of sound design, music and audio post-production projects.
-          </p>
+          <p className="works-eyebrow">{currentMessages.works.eyebrow}</p>
+          <h1>{currentMessages.works.title}</h1>
+          <p className="works-intro">{currentMessages.works.intro}</p>
         </div>
 
         <div className="works-filters" aria-label="Project filters">
@@ -58,7 +56,7 @@ export default function Works() {
         </div>
 
         <p className="works-count">
-          {filteredProjects.length} {filteredProjects.length === 1 ? "project" : "projects"}
+          {filteredProjects.length} {filteredProjects.length === 1 ? currentMessages.works.countSingular : currentMessages.works.countPlural.replace("{count}", filteredProjects.length)}
         </p>
 
         <div className="projects-grid">

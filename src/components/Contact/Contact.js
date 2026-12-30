@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import "./Contact.css";
 
-function Contact() {
+function Contact({ currentMessages }) {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -29,15 +29,15 @@ function Contact() {
       });
 
       if (response.ok) {
-        setStatus("Thanks! Your message has been sent.");
+        setStatus(currentMessages.contact.status.success);
         setStatusType("success");
         setFormData({ name: "", email: "", message: "" });
       } else {
-        setStatus("Oops! Something went wrong. Please try again.");
+        setStatus(currentMessages.contact.status.error);
         setStatusType("error");
       }
     } catch (error) {
-      setStatus("Oops! Couldn't connect. Please try again.");
+      setStatus(currentMessages.contact.status.connectionError);
       setStatusType("error");
     } finally {
       setIsSending(false);
@@ -46,13 +46,13 @@ function Contact() {
 
   return (
     <section id="contact" className="contact section">
-      <h2>Contact</h2>
-      <p>Feel free to reach out if you want to collaborate on a project.</p>
+      <h2>{currentMessages.contact.title}</h2>
+      <p>{currentMessages.contact.intro}</p>
       <form onSubmit={handleSubmit} className="contact-form">
         <input
           type="text"
           name="name"
-          placeholder="Your Name"
+          placeholder={currentMessages.contact.placeholders.name}
           value={formData.name}
           onChange={handleChange}
           required
@@ -60,20 +60,20 @@ function Contact() {
         <input
           type="email"
           name="email"
-          placeholder="Your Email"
+          placeholder={currentMessages.contact.placeholders.email}
           value={formData.email}
           onChange={handleChange}
           required
         />
         <textarea
           name="message"
-          placeholder="Your Message"
+          placeholder={currentMessages.contact.placeholders.message}
           value={formData.message}
           onChange={handleChange}
           required
         />
         <button type="submit" disabled={isSending}>
-          {isSending ? "Sending..." : "Send"}
+          {isSending ? currentMessages.contact.buttons.sending : currentMessages.contact.buttons.send}
         </button>
       </form>
       {status && <p className={`form-status ${statusType}`}>{status}</p>}

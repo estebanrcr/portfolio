@@ -1,7 +1,7 @@
 import React from "react";
 import "./About.css";
 
-function About() {
+function About({ language, currentMessages }) {
   return (
     <section id="about" className="about section">
       <div
@@ -10,22 +10,10 @@ function About() {
       ></div>
 
       <div className="about-text section">
-        <h2>About Me</h2>
-        <p>
-          I’m a sound designer, re-recording mixer, and music composer with over 15 years
-          of experience in audiovisual post-production, working across film, television,
-          advertising, and digital media. My work brings together sound design, mixing,
-          and music composition to create immersive sonic experiences that enhance
-          storytelling and give each project its own identity.
-        </p>
+        <h2>{currentMessages.about.title}</h2>
+        <p>{currentMessages.about.para1}</p>
 
-        <p>
-          Throughout my career, I’ve collaborated with production companies, agencies,
-          broadcasters, and creative teams on a wide range of projects — from films and
-          documentaries to commercials, animation, and digital campaigns. I approach every
-          project with a strong attention to detail, a creative mindset, and a commitment
-          to delivering sound that serves the story.
-        </p>
+        <p>{currentMessages.about.para2}</p>
       </div>
     </section>
   );

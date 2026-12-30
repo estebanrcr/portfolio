@@ -5,7 +5,7 @@ import "./Navbar.css";
 
 const SECTION_IDS = ["home", "work", "about", "services", "contact"];
 
-function Navbar() {
+function Navbar({ language, setLanguage, currentMessages }) {
   const [isOpen, setIsOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
   const toggleMenu = () => setIsOpen(!isOpen);
@@ -78,24 +78,32 @@ function Navbar() {
         <span></span>
       </div>
 
+      <div
+        className="navbar-lang"
+        onClick={() => setLanguage(language === "en" ? "es" : "en")}
+        title={language === "en" ? "Switch to English" : "Cambiar a Español"}
+      >
+        {language === "en" ? "EN" : "ES"}
+      </div>
+
       <ul className={`navbar-links ${isOpen ? "active" : ""}`}>
         <li className={activeSection === "home" ? "active" : ""} onClick={() => handleScrollOrNavigate("home")}>
-          <span>HOME</span>
+          <span>{currentMessages.navbar.home}</span>
         </li>
         <li className={activeSection === "work" ? "active" : ""} onClick={() => handleScrollOrNavigate("work")}>
-          <span>WORK</span>
+          <span>{currentMessages.navbar.work}</span>
         </li>
         <li className={activeSection === "about" ? "active" : ""} onClick={() => handleScrollOrNavigate("about")}>
-          <span>ABOUT</span>
+          <span>{currentMessages.navbar.about}</span>
         </li>
         <li className={activeSection === "services" ? "active" : ""} onClick={() => handleScrollOrNavigate("services")}>
-          <span>SERVICES</span>
+          <span>{currentMessages.navbar.services}</span>
         </li>
         <li className={activeSection === "contact" ? "active" : ""} onClick={() => handleScrollOrNavigate("contact")}>
-          <span>CONTACT</span>
+          <span>{currentMessages.navbar.contact}</span>
         </li>
         <li className={activeSection === "labs" ? "active" : ""}>
-          <Link to="/labs" onClick={closeMenu}> LABS </Link>
+          <Link to="/labs" onClick={closeMenu}>{currentMessages.navbar.labs}</Link>
         </li>
       </ul>
     </nav>

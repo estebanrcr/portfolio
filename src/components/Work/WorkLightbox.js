@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import "./WorkLightbox.css";
 
-export default function WorkLightbox({ projects, index, onClose, onChange }) {
+export default function WorkLightbox({ projects, index, onClose, onChange, currentMessages }) {
   const dialogRef = useRef(null);
   const project = projects[index];
 
@@ -43,14 +43,14 @@ export default function WorkLightbox({ projects, index, onClose, onChange }) {
         onClick={(event) => event.stopPropagation()}
         role="dialog"
         aria-modal="true"
-        aria-label={project.title}
+        aria-label={currentMessages.workLightbox.close}
       >
         <button
           type="button"
           className="lightbox-arrow lightbox-prev"
           onClick={goPrev}
-          aria-label="Previous video"
-          title="Previous video"
+          aria-label={currentMessages.workLightbox.prev}
+          title={currentMessages.workLightbox.prev}
         >
           ‹
         </button>
@@ -61,8 +61,8 @@ export default function WorkLightbox({ projects, index, onClose, onChange }) {
               type="button"
               className="lightbox-btn"
               onClick={toggleFullscreen}
-              aria-label="Fullscreen"
-              title="Fullscreen"
+              aria-label={currentMessages.workLightbox.fullscreen}
+              title={currentMessages.workLightbox.fullscreen}
             >
               ⛶
             </button>
@@ -70,8 +70,8 @@ export default function WorkLightbox({ projects, index, onClose, onChange }) {
               type="button"
               className="lightbox-btn"
               onClick={onClose}
-              aria-label="Close"
-              title="Close"
+              aria-label={currentMessages.workLightbox.close}
+              title={currentMessages.workLightbox.close}
             >
               ✕
             </button>
@@ -99,8 +99,8 @@ export default function WorkLightbox({ projects, index, onClose, onChange }) {
           type="button"
           className="lightbox-arrow lightbox-next"
           onClick={goNext}
-          aria-label="Next video"
-          title="Next video"
+          aria-label={currentMessages.workLightbox.next}
+          title={currentMessages.workLightbox.next}
         >
           ›
         </button>
