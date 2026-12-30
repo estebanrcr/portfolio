@@ -30,13 +30,12 @@ export default function ProjectPage() {
       <h1 className="project-title">{project.title}</h1>
       <div className="project-video">
         <iframe
-          src={`https://www.youtube.com/embed/${project.youtubeId}?rel=0&modestbranding=1&showinfo=0`}
+          src={`https://www.youtube.com/embed/${project.youtubeId}`}
           title={project.title}
           frameBorder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
         ></iframe>
-        <div className="yt-title-mask" />
       </div>
       <p className="project-description">{project.description}</p>
 
