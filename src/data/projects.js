@@ -450,6 +450,14 @@ const projects = [
     description: "Tokio",
     thumbnail: "/images/Work_img/tokio.jpg"
   },
+  {
+    id: "project-56",
+    title: "Animal Moribus",
+    category: "film",
+    youtubeId: "NwRzO_smQ00",
+    description: "Animal Moribus",
+    thumbnail: "/images/Work_img/animal_moribus.jpg"
+  },
 ];
 
 export default projects;
