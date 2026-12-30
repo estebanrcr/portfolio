@@ -1,12 +1,14 @@
 import React, { useEffect, useMemo, useState } from "react";
 import projects from "../../data/projects";
 import ProjectCard from "../Work/ProjectCard";
+import WorkLightbox from "../Work/WorkLightbox";
 import Footer from "../Footer/Footer";
 import "../Work/Work.css";
 import "./Works.css";
 
 export default function Works() {
   const [activeCategory, setActiveCategory] = useState("All");
+  const [activeIndex, setActiveIndex] = useState(null);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -60,11 +62,23 @@ export default function Works() {
         </p>
 
         <div className="projects-grid">
-          {filteredProjects.map((project) => (
-            <ProjectCard key={project.id} project={project} />
+          {filteredProjects.map((project, index) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              onSelect={() => setActiveIndex(index)}
+            />
           ))}
         </div>
       </section>
+      {activeIndex !== null && (
+        <WorkLightbox
+          projects={filteredProjects}
+          index={activeIndex}
+          onChange={setActiveIndex}
+          onClose={() => setActiveIndex(null)}
+        />
+      )}
       <Footer />
     </>
   );

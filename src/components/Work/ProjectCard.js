@@ -26,7 +26,7 @@ export default function ProjectCard({ project, overlay = false, onSelect }) {
     </>
   );
 
-  if (overlay && onSelect) {
+  if (onSelect) {
     return (
       <div
         className="project-item"

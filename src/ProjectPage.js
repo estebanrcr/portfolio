@@ -1,17 +1,13 @@
 // src/ProjectPage.js
 import React, { useEffect } from "react";
-import { Link, useParams, useNavigate } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
 import projects from "./data/projects";
 import "./ProjectPage.css";
 
 export default function ProjectPage() {
   const { id } = useParams();
   const navigate = useNavigate();
-  const index = projects.findIndex((p) => p.id === id);
-  const project = projects[index];
-
-  const prev = index > 0 ? projects[index - 1] : null;
-  const next = index >= 0 && index < projects.length - 1 ? projects[index + 1] : null;
+  const project = projects.find((p) => p.id === id);
 
   // Scroll to top on page load
   useEffect(() => {
@@ -50,25 +46,6 @@ export default function ProjectPage() {
       <button onClick={goBackToWorks} className="back-button">
         ← Back to Works
       </button>
-
-      {(prev || next) && (
-        <nav className="project-nav" aria-label="Project navigation">
-          {prev ? (
-            <Link className="project-nav-link" to={`/work/${prev.id}`} title={prev.title}>
-              <span className="project-nav-label">← previous</span>
-              <span className="project-nav-title">{prev.title}</span>
-            </Link>
-          ) : (
-            <span />
-          )}
-          {next && (
-            <Link className="project-nav-link project-nav-next" to={`/work/${next.id}`} title={next.title}>
-              <span className="project-nav-label">next →</span>
-              <span className="project-nav-title">{next.title}</span>
-            </Link>
-          )}
-        </nav>
-      )}
     </div>
   );
 }

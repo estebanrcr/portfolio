@@ -87,6 +87,10 @@
   font-size: 0.72em;
 }
 
+.works-page .project-item {
+  cursor: pointer;
+}
+
 /* On desktop, keep the title close in size to the category tag */
 @media (min-width: 901px) {
   .works-page .project-item h3 {
