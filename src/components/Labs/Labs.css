@@ -58,6 +58,14 @@
 }
 
 @media (max-width: 600px) {
+  .Labs h1 {
+    font-size: 2rem;
+  }
+
+  .Labs h2 {
+    font-size: 1.8rem;
+  }
+
   .labs-video h3 {
     font-size: 1.05rem;
   }

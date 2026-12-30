@@ -4,7 +4,7 @@ import "./Labs.css";
 function Labs() {
   return (
     <section id="Labs" className="Labs section">
-    <div style={{ textAlign: "center", padding: "2rem" }}>
+    <div style={{ textAlign: "center", padding: "2rem 0" }}>
       <h1>Labs Page</h1>
       <p>This is the Labs page content.</p>
 

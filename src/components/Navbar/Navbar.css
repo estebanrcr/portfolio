@@ -2,6 +2,7 @@
   position: fixed;
   top: 0;
   width: 100%;
+  box-sizing: border-box;
   background-color: rgba(0, 0, 0, 0.68);
   backdrop-filter: blur(8px);
   display: flex;
@@ -90,6 +91,9 @@
     top: 0;
     right: 0;
     height: 100vh;
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow-y: auto;
     width: 100%;
     background-color: rgba(38, 35, 35, 0.95);
     display: flex;
