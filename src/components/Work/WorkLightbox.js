@@ -80,12 +80,13 @@ export default function WorkLightbox({ projects, index, onClose, onChange }) {
           <div className="lightbox-video">
             <iframe
               key={project.youtubeId}
-              src={`https://www.youtube.com/embed/${project.youtubeId}?autoplay=1&rel=0`}
+              src={`https://www.youtube.com/embed/${project.youtubeId}?autoplay=1&rel=0&modestbranding=1&showinfo=0`}
               title={project.title}
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
               allowFullScreen
             />
+            <div className="yt-title-mask" />
             <div className="lightbox-caption">
               <span className="lightbox-title">{project.title}</span>
               <span className={`project-category ${project.category.toLowerCase().replace(/\s/g, "-")}`}>

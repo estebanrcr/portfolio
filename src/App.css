@@ -32,3 +32,15 @@ button {
   max-width: var(--max-content-width);
   margin: 0 auto;
 }
+
+/* Cover YouTube's own title bar inside embedded players */
+.yt-title-mask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 46px;
+  background: linear-gradient(to bottom, #000 0%, #000 72%, rgba(0, 0, 0, 0) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
