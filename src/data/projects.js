@@ -407,8 +407,16 @@ const projects = [
     title: "IF - Holiday",
     category: "animation",
     youtubeId: "GfeRNgo7ZVY",
-    description: "IF — Holiday",
+    description: "IF - Holiday",
     thumbnail: "/images/Work_img/if_holiday.jpg"
+  },
+  {
+    id: "project-51",
+    title: "LEX - Benchmarking Cost",
+    category: "podcast",
+    youtubeId: "HRRmoSv4194",
+    description: "LEX - Benchmarking Cost",
+    thumbnail: "/images/Work_img/lex_benchmarking_cost.jpg"
   },
 ];
 
