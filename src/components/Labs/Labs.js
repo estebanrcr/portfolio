@@ -22,6 +22,20 @@ function Labs() {
       
  
       <h2>360 audio</h2>
+
+      <div className="labs-video">
+        <h3>Violencia de genero - Gobierno de cordoba</h3>
+        <div className="labs-video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/2ai_7JT-OLA?rel=0"
+            title="Violencia de genero - Gobierno de cordoba"
+            frameBorder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowFullScreen
+          />
+        </div>
+        <p className="labs-video-hint">Arrastrá el video para explorar el audio en 360°.</p>
+      </div>
     </div>
     </section>
   );
