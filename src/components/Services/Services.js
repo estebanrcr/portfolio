@@ -97,7 +97,7 @@ export default function Services() {
         </div>
 
         <div className="clients-column">
-          <h3>CLIENTS</h3>
+          <h3>SELECTED CLIENTS</h3>
           <ul className="clients-list">
             {clients.map((client) => (
               <li key={client} className="client-chip">
