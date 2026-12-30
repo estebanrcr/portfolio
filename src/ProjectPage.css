@@ -10,6 +10,63 @@
   margin-bottom: 0rem;
 }
 
+.project-page .project-category {
+  font-size: 0.85rem;
+  vertical-align: middle;
+}
+
+/* Previous / next project navigation */
+.project-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 1rem;
+  max-width: 900px;
+  margin: 3rem auto 0;
+}
+
+.project-nav-link {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  color: #ffffff;
+  text-decoration: none;
+  text-align: left;
+  transition: border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-nav-next {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.project-nav-link:hover,
+.project-nav-link:focus-visible {
+  border-color: #17fd36;
+  background-color: rgba(23, 253, 54, 0.08);
+  box-shadow: 0 0 14px rgba(23, 253, 54, 0.2);
+}
+
+.project-nav-label {
+  color: #17fd36;
+  font-family: "Fira Code", monospace;
+  font-size: 0.75rem;
+}
+
+.project-nav-title {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 0.9rem;
+  color: #cccccc;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .project-page iframe {
   max-width: 900px;
   width: 100%;
@@ -84,5 +141,15 @@
   .project-page .back-button {
     font-size: 1rem;
     padding-top: 3rem;
+  }
+
+  .project-nav {
+    flex-direction: column;
+    margin-top: 2rem;
+  }
+
+  .project-nav-next {
+    text-align: left;
+    align-items: flex-start;
   }
 }

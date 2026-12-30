@@ -35,6 +35,7 @@
   position: relative;
   display: inline-block;
   padding-bottom: 4px;
+  font-size: 1.1rem;
 }
 
 .navbar-links li a {
@@ -132,8 +133,12 @@
     font-size: 1.2rem;
   }
 
+  .navbar-links li > span,
   .navbar-links li a {
     font-size: 1.3rem;
+  }
+
+  .navbar-links li a {
     color: #18e64b;
     text-decoration: none;
     transition: color 0.3s ease;

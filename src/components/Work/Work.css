@@ -115,11 +115,9 @@
   text-shadow: 1px 0 red, -1px 0 blue;
   letter-spacing: 1px;
   font-weight: 600;
-  text-transform: uppercase;
 }
 .project-category.podcast {
   font-family: "Courier New", monospace; /* retro, audio-console vibe */
-  font-variant: small-caps;               /* makes it look broadcast-like */
   letter-spacing: 1px;
   color: #f5a623;                         /* warm tone, like audio waves */
   text-shadow: 0 0 6px rgba(245, 166, 35, 0.4); /* subtle glow */
@@ -128,7 +126,6 @@
   color: #7cf7ff;
   font-weight: 600;
   letter-spacing: 1.5px;
-  text-transform: uppercase;
   text-shadow: 0 0 8px rgba(124, 247, 255, 0.35);
 }
 .project-category.series {
@@ -239,7 +236,7 @@
   }
 
   .project-item h3 {
-    margin-top: 3rem;
+    margin-top: 0.3rem;
     font-size: 1.1rem;
     padding-bottom: 0;
   }

@@ -28,9 +28,9 @@ function App() {
             <Footer />
           </>
         } />
-        <Route path="/work/:id" element={<ProjectPage />} />
+        <Route path="/work/:id" element={<><ProjectPage /><Footer /></>} />
         <Route path="/works" element={<Works />} />
-        <Route path="/labs" element={<Labs />} /> {/* new Labs route */}
+        <Route path="/labs" element={<><Labs /><Footer /></>} /> {/* new Labs route */}
       </Routes>
     </Router>
   );
