@@ -434,6 +434,14 @@ const projects = [
     description: "Vis a Vis - Lois",
     thumbnail: "/images/Work_img/vis_a_vis_lois.jpg"
   },
+  {
+    id: "project-54",
+    title: "La Apuesta",
+    category: "short",
+    youtubeId: "rZMU3eEN-aI",
+    description: "La Apuesta",
+    thumbnail: "/images/Work_img/la_apuesta.jpg"
+  },
 ];
 
 export default projects;
