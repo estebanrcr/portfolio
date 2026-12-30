@@ -458,6 +458,22 @@ const projects = [
     description: "Animal Moribus",
     thumbnail: "/images/Work_img/animal_moribus.jpg"
   },
+  {
+    id: "project-57",
+    title: "Mario Sanzano - 50 años",
+    category: "short",
+    youtubeId: "dl508T8Z89M",
+    description: "Mario Sanzano - 50 años",
+    thumbnail: "/images/Work_img/mario_sanzano_50_anios.jpg"
+  },
+  {
+    id: "project-58",
+    title: "Soñando Martin - Trailer",
+    category: "documentary",
+    youtubeId: "DFczkV-CGG8",
+    description: "Soñando Martin - Trailer",
+    thumbnail: "/images/Work_img/soñando_martin.jpg"
+  },
 ];
 
 export default projects;
