@@ -12,21 +12,19 @@ function About() {
       <div className="about-text section">
         <h2>About Me</h2>
         <p>
-          I’m a <strong>sound designer</strong>, <strong>re-recording engineer</strong>,
-          and <strong>music composer</strong> with over a decade of experience in film,
-          television, and digital media. My work focuses on crafting immersive sonic worlds —
-          from subtle textures to impactful soundscapes.
+          I’m a sound designer, re-recording mixer, and music composer with over 15 years
+          of experience in audiovisual post-production, working across film, television,
+          advertising, and digital media. My work brings together sound design, mixing,
+          and music composition to create immersive sonic experiences that enhance
+          storytelling and give each project its own identity.
         </p>
 
         <p>
-          I’ve collaborated with production companies, agencies, and artists across
-          different platforms — including broadcast, animation, commercials, and online
-          campaigns. Every project is an opportunity to build a unique sonic identity.
-        </p>
-
-        <p className="quote">
-          “Sound is not just what we hear — it’s what we feel.”
-          
+          Throughout my career, I’ve collaborated with production companies, agencies,
+          broadcasters, and creative teams on a wide range of projects — from films and
+          documentaries to commercials, animation, and digital campaigns. I approach every
+          project with a strong attention to detail, a creative mindset, and a commitment
+          to delivering sound that serves the story.
         </p>
       </div>
     </section>
